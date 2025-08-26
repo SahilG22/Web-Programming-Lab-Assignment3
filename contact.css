@@ -1,0 +1,11 @@
+.contact {
+  display: flex;
+  margin: 1rem;
+}
+.details > ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: larger;
+}
